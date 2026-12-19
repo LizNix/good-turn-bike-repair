@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b1920">
+  <meta name="description" content="A six-scene branding adventure for service businesses. Step into Nell’s print shop and leave with a palette, a type pairing and a proof of your own.">
+  <title>The Night Press · A branding adventure</title>
+  <link rel="icon" href="moon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="press.css">
+  <script type="module" src="press.js"></script>
+</head>
+<body>
+  <header class="shell">
+    <div class="mark"><img alt="" src="moon.svg" width="36" height="36">The Night Press</div>
+    <button data-act="help" class="link">How to play</button>
+    <button data-act="restart" class="link" hidden>Start over</button>
+  </header>
+  <main class="shell" id="main">
+    <section class="cover">
+      <div class="arrival">
+        <p class="kicker">A branding adventure</p>
+        <h1>The Night <br><i>Press</i></h1>
+        <p class="lead">A light’s still on in the print shop. Inside, Nell has tomorrow’s newspaper and a blank space for your business.</p>
+        <p>Make six choices. Leave with a color palette, a pair of typefaces and a preview of your brand.</p>
+        <button data-act="enter" class="primary" id="enter" disabled>Enter the print shop <span aria-hidden="true">→</span></button>
+        <noscript>Turn on JavaScript to play. Your choices stay in your browser.</noscript>
+      </div>
+      <figure class="shop"><img src="shop.svg" fetchpriority="high" alt="A brass lamp lights a little print shop beneath a crescent moon. The sign on the door reads Open."></figure>
+    </section>
+  </main>
+  <footer class="shell"><span>For service businesses · Free playtest</span><span>Your answers stay in this tab.</span></footer>
+  <dialog id="info" aria-labelledby="help-title">
+    <h2 id="help-title">How to play</h2>
+    <p>Use a real service business, make one up or borrow Good Turn, a mobile bicycle workshop. Choose the answers you’d like to be true. There’s no score.</p>
+    <p>Nell remembers each decision. You can go back, mix type and ink, then revise any one choice after the reveal.</p>
+    <p>Use Tab to move, arrow keys to change a selection and Enter to continue. You can print the result or save a PDF from your browser.</p>
+    <p>Handwritten scenes and design rules power this playtest. There’s no AI call or account. Refreshing or closing the tab clears your work.</p>
+    <form method="dialog"><button class="primary">Got it</button></form>
+  </dialog>
+  <dialog id="confirm" aria-labelledby="restart-title">
+    <h2 id="restart-title">Start a fresh edition?</h2>
+    <p>This clears your choices and the current proof.</p>
+    <form method="dialog"><button class="link" value="cancel">Keep playing</button><button class="primary" value="reset">Start over</button></form>
+  </dialog>
+</body>
+</html>

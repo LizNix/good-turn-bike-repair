@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 700 730" fill="#0a1d27">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#102632"/><stop offset=".72" stop-color="#41686d"/><stop offset="1" stop-color="#b5986f"/></linearGradient>
+ <radialGradient id="light"><stop stop-color="#ffd593" stop-opacity=".42"/><stop offset="1" stop-color="#f3aa48" stop-opacity="0"/></radialGradient>
+ <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#ad542b"/><stop offset=".5" stop-color="#ffc064"/><stop offset=".98" stop-color="#ffde8f"/></linearGradient>
+ <linearGradient id="road" x2="0" y2="1"><stop stop-color="#315058"/><stop offset="1" stop-color="#091b24"/></linearGradient>
+ <linearGradient id="shine" x2="0" y2="1"><stop stop-color="#ec9c42" stop-opacity=".75"/><stop offset="1" stop-color="#c57330" stop-opacity="0"/></linearGradient>
+ <pattern id="brick" width="36" height="18" patternUnits="userSpaceOnUse"><path d="M0 1H36M0 10H36M18 1v9M1 10v8" stroke="#e5b767" opacity=".12"/></pattern>
+ <pattern id="roof" width="14" height="9" patternUnits="userSpaceOnUse"><path d="M0 0Q7 12 14 0" fill="none" stroke="#678583" opacity=".34"/></pattern>
+ <pattern id="stone" width="94" height="22" patternUnits="userSpaceOnUse"><path d="M0 0H94M0 12H94M12 0l-3 12M66 0l-1 12M32 12l-2 10M81 12l-3 10" stroke="#091c26" fill="none" stroke-width="3"/></pattern>
+ <g id="star" fill="#ffdc8a"><path d="M0-9L1.7-2 7 0 1.7 1.7 0 9-1.7 1.7-7 0-1.7-2Z"/></g>
+ <g id="stars" fill="#fbe8b9">
+  <circle cx="17" cy="50" r="1.7"/><circle cx="38" cy="3" r="1"/><circle cx="105" cy="39" r="1.4"/><circle cx="79" cy="77" r="1"/><circle cx="142" cy="88" r="1.6"/><circle cx="163" cy="37" r=".9"/><circle cx="65" cy="28" r="1.3"/><circle cx="21" cy="98" r="1.2"/>
+ </g>
+ <g id="lit"><path fill="#ffbd66" d="M0 0h24v40H0z"/><path d="M12 0v40M0 15h24" stroke="#162630" stroke-width="4"/></g>
+ <g id="building"><path d="M0 193V56L46 2l43 54v137M6 60V13h12v47"/><use xlink:href="#lit" x="12" y="72"/><use xlink:href="#lit" x="54" y="72"/><use xlink:href="#lit" x="12" y="130"/></g>
+ <g id="awning"><path d="M0 0h40l0 29q-20 29-40 0Z" fill="#193541" stroke="#07151f" stroke-width="3"/><path d="M2 28q18 24 36 0" stroke="#bc834c" fill="none" stroke-width="2"/></g>
+ <g id="wheel" fill="none" stroke="#422a27">
+   <circle r="52" stroke-width="10"/><circle r="9" stroke-width="8"/>
+   <path d="M0-49V49M-49 0h98M-36-36l72 72M36-36l-72 72" stroke-width="5"/>
+ </g>
+ <g id="plant"><path d="M-20 0h42L15 42h-28ZM5 6q-40-10-40-52Q-5-46 5 6Q7-34 38-38Q33-3 5 6Q-25-55 5-79Q27-51 5 6"/><path d="M-19 6H19M3-4l1-53" stroke="#916237" stroke-width="2"/></g>
+ <g id="lantern">
+  <circle r="94" fill="url(#light)"/><path d="M0-39V-56M-23-18L0-42 23-18M-18-15H18L12 26H-12Z" stroke="#0c1921" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M-13-13H13L9 21H-9Z" fill="#ffdb82"/><path d="M-4-12L-3 20M5-12L3 20" stroke="#be6c2d" stroke-width="2"/>
+ </g>
+</defs>
+<path fill="url(#sky)" d="M0 0H700V730H0Z"/>
+<g>
+ <use xlink:href="#stars" x="0" y="12"/><use xlink:href="#stars" x="175" y="-6"/><use xlink:href="#stars" x="333" y="12"/><use xlink:href="#stars" x="531" y="13"/>
+ <use xlink:href="#stars" x="28" y="117"/><use xlink:href="#stars" x="210" y="85"/><use xlink:href="#stars" x="382" y="106"/><use xlink:href="#stars" x="510" y="153"/>
+ <use xlink:href="#star" x="116" y="92"/><use xlink:href="#star" x="337" y="49"/><use xlink:href="#star" x="465" y="98"/><use xlink:href="#star" x="637" y="60"/><use xlink:href="#star" x="607" y="212"/>
+</g>
+<circle cx="551" cy="116" r="139" fill="url(#light)" opacity=".45"/>
+<path d="M571 63A54 54 0 1 0 603 139A49 49 0 0 1 571 63Z" fill="#ffe7aa"/>
+<path d="M-10 228Q106 204 200 225H-10M700 235q-43-15-101-2l-116 9h217M307 110q62-12 106 0Z" fill="#93a99a" opacity=".3"/>
+<g opacity=".65">
+ <use xlink:href="#building" transform="translate(15 298) scale(1.5)"/><use xlink:href="#building" transform="translate(533 326) scale(1.4)"/>
+</g>
+<path d="M0 143L72 246V596H0M700 194L630 265V603H700"/>
+<use xlink:href="#lit" x="17" y="293"/><use xlink:href="#lit" x="656" y="335"/>
+<path d="M147 161Q107 204 0 216M485 175Q563 295 700 278" fill="none" stroke="#071a21" stroke-width="3"/>
+<path fill="url(#road)" d="M0 578H700V730H0Z"/>
+<path d="M0 599H700M0 614H700" stroke="#0b1b26" stroke-width="7"/>
+<path d="M143 586H557L696 718H2Z" fill="url(#shine)"/>
+<path d="M0 616H700V730H0Z" fill="url(#stone)"/>
+<path d="M281 638h78m23 17h51m-211 21h49m43 23h69" stroke="#e6bc76" opacity=".56" stroke-width="4"/>
+<!-- Cornice and chimney -->
+<path d="M184 154V74H235V158" stroke="#091923" stroke-width="6"/><path fill="#2b4951" d="M209 75H233V155H209Z"/><path d="M177 67H242V82H177Z"/>
+<path d="M210 57Q186 36 221 25T235-7" fill="none" stroke="#82938b" opacity=".25" stroke-width="11"/>
+<path d="M106 588V180H598V588Z" fill="#1b3842" stroke="#071b23" stroke-width="8"/>
+<path d="M108 588V186H595V588Z" fill="url(#brick)"/>
+<path d="M94 202L142 133H565L610 202Z" fill="#132c37" stroke="#0a1820" stroke-width="6"/>
+<path d="M94 202L142 133H565L610 202Z" fill="url(#roof)"/>
+<path d="M135 134H571M85 199H620" stroke="#091720" stroke-width="14"/>
+<path d="M134 127H574M88 193H617" stroke="#6a8580" stroke-width="3"/>
+<rect x="98" y="208" width="508" height="103" fill="#0c222c" stroke="#081a21" stroke-width="6"/>
+<path d="M122 219H582L593 230V284L582 295H121L111 284V230Z" fill="none" stroke="#c39252" stroke-width="2.5"/>
+<text x="352" y="273" fill="#ffdc91" font-family="Georgia,'Times New Roman',serif" font-size="45" font-weight="bold" text-anchor="middle" letter-spacing="2">NIGHT PRESS</text>
+<use xlink:href="#star" transform="translate(154 257) scale(1.7)"/><use xlink:href="#star" transform="translate(548 257) scale(1.7)"/>
+<!-- Amber shop window and platen press -->
+<rect x="132" y="336" width="439" height="196" fill="url(#glass)" stroke="#081a21" stroke-width="10"/>
+<path d="M138 510V428H402M138 464H211M347 464H410" stroke="#9e582a" stroke-width="7" fill="none"/>
+<path d="M150 425v-27h12v27m6 0v-21h6v21l9-22 4 2-8 20M353 425v-19h20v19m9 0v-25h13v25" opacity=".65"/>
+<path d="M222 512L247 467H313L340 515M248 451V393H308V438H292V404H264V448Z" fill="#422a27"/>
+<path d="M229 452H326V469H229ZM241 386H316V398H241ZM276 392V369H284V392Z" fill="#422a27"/>
+<use xlink:href="#wheel" transform="translate(329 468) scale(.71)"/>
+<path d="M182 346V375M166 390q3-19 16-19t16 19Z" stroke="#482e23" stroke-width="4"/>
+<path d="M134 394H407M222 348V515M393 350V536" stroke="#0b1e28" stroke-width="8"/>
+<path d="M129 510H409V576H129ZM415 332H564V583H415Z"/>
+<path d="M143 532H386V563H143ZM428 346H550V573H428Z" fill="#21424a" stroke="#996c44" stroke-width="3"/>
+<rect x="440" y="354" width="97" height="132" fill="url(#glass)"/>
+<path d="M488 351V486M438 391H538" stroke="#0b1e28" stroke-width="6"/>
+<path d="M442 509H536V556H442Z" stroke="#af8153" stroke-width="2"/>
+<circle cx="536" cy="499" r="6" fill="#fec570"/>
+<g transform="translate(489 441) rotate(-6)">
+ <path d="M-21 0L0-27 21 0" stroke="#47291c" fill="none" stroke-width="2"/>
+ <rect x="-34" y="-9" width="68" height="30" rx="3"/>
+ <text y="11" font-family="monospace" font-size="17" font-weight="bold" text-anchor="middle" fill="#ffe693">OPEN</text>
+</g>
+<g transform="translate(92 306)">
+ <g id="three"><use xlink:href="#awning"/><use xlink:href="#awning" x="40"/><use xlink:href="#awning" x="80"/></g>
+ <use xlink:href="#three" x="120"/><use xlink:href="#three" x="240"/><use xlink:href="#three" x="360"/><use xlink:href="#awning" x="480"/>
+ <path d="M-9 0H529" stroke="#a88150" stroke-width="4"/>
+</g>
+<path d="M94 585H610M394 597H586" stroke="#081923" stroke-width="12"/>
+<path d="M406 579H567M396 591H584" stroke="#ad9067" stroke-width="4"/>
+<use xlink:href="#plant" transform="translate(126 534) scale(1.42)"/><use xlink:href="#plant" transform="translate(598 532) scale(1.45)"/>
+<use xlink:href="#lantern" x="106" y="391"/><use xlink:href="#lantern" x="593" y="391"/>
+<g transform="translate(218 570) rotate(6)">
+ <path d="M-33 32L-35-74H37L40 32M-32 8H37" stroke="#081922" stroke-width="9"/>
+ <rect x="-30" y="-67" width="62" height="70" stroke="#c8954e" stroke-width="3"/>
+ <path d="M-20-51H21M-14-21H15M-8-12H9" stroke="#dbcea6" stroke-width="3"/>
+ <use xlink:href="#star" y="-36"/>
+</g>
+</svg>
