@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6ecca">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Crect width='60' height='60' fill='%23f6ecca' rx='10'/%3E%3Cg stroke='%23b43722' stroke-width='4' fill='none' transform='translate(30 30) rotate(-30)'%3E%3Cpath d='M-14 -9Q0 -5 14 -9a10 10 0 1 1 0 18Q0 5 -14 9a10 10 0 1 1 0 -18Z'/%3E%3Ccircle cx='-18' r='3'/%3E%3Ccircle cx='18' r='3'/%3E%3C/g%3E%3C/svg%3E">
+  <title>Good Turn — Mobile bicycle repair concept</title>
+  <meta name="description" content="A fictional Portland bike repair service. Explore the mobile workshop, try the interactive repair guide and plan a sample neighborhood visit.">
+  <link rel="stylesheet" href="site.css">
+  <script defer src="site.js"></script>
+</head>
+<body id="top">
+<a class="skip btn" href="#main">Skip to content</a>
+<svg class="library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0">
+  <defs>
+ <g id="link" stroke-width="4" fill="none">
+  <path d="M-15 -10C-5 -7 5 -7 15 -10A11 11 0 1 1 15 10C5 7 -5 7 -15 10A11 11 0 1 1 -15 -10Z"/>
+  <circle cx="-19" r="3.7"/><circle cx="19" r="3.7"/>
+ </g>
+ <g id="window" stroke="#f6ecca" stroke-width="3" fill="#446b7f">
+  <path d="M0 0H27V45H0ZM-3 46H30M13 0V44M0 20H27"/>
+ </g>
+ <g id="house">
+  <path d="M15 92L103 15L190 92V274H15Z" fill="#a5c2c7" stroke="#f6ecca" stroke-width="5"/>
+  <path d="M141 58V15H164V69M138 17H167" stroke="#446b7f" stroke-width="4" fill="#446b7f"/>
+  <path d="M0 103L102 12L206 103" fill="none" stroke="#f6ecca" stroke-width="19"/>
+  <path d="M0 98L102 7L206 98" fill="none" stroke="#446b7f" stroke-width="8"/>
+  <use href="#window" x="53" y="100"/><use href="#window" x="121" y="100"/>
+  <path d="M15 165H187M24 172V264M172 172V264" stroke="#f6ecca" stroke-width="7" fill="none"/>
+  <path d="M0 165L22 147H180L204 165ZM84 192H120V274H84Z" fill="#446b7f"/>
+  <use href="#window" x="40" y="193"/><use href="#window" x="134" y="193"/>
+  <circle cx="102" cy="65" r="11" fill="#446b7f" stroke="#f6ecca" stroke-width="4"/>
+ </g>
+ <g id="tree">
+  <path fill="#446b7f" d="M0 153q-45 -2 -32 -44q-18 -19 4 -42q-1 -22 11 -27q15 -74 34 0q20 16 13 34q20 16 6 34q18 42 -36 45"/>
+  <path stroke="#f6ecca" stroke-width="3" fill="none" d="M0 187V47M0 98L-18 73M0 112L23 86M0 129L-23 111"/>
+ </g>
+ <g id="spokes" stroke="#446b7f" stroke-width="1.3">
+  <path id="four" d="M-55 0H55M0 -55V55M-39 -39L39 39M-39 39L39 -39"/>
+  <use href="#four" transform="rotate(22.5)"/>
+  <use href="#four" transform="rotate(11.25)"/>
+  <use href="#four" transform="rotate(33.75)"/>
+ </g>
+ <g id="rim">
+  <circle r="58" stroke="#193544" stroke-width="6" fill="#f6ecca"/>
+  <use href="#spokes"/>
+  <circle r="7" fill="#193544"/>
+ </g>
+ <g id="tourer" stroke-linejoin="round" stroke-linecap="round">
+  <use href="#rim"/><use href="#rim" x="190"/>
+  <g fill="none">
+   <path d="M0 0L48 -72L79 10L0 0ZM48 -72L146 -72L153 -49L79 10M153 -49L175 -7L190 0" stroke="#b43722" stroke-width="6"/>
+   <path d="M49 -71L41 -95M146 -72L139 -95H163" stroke="#193544" stroke-width="5"/>
+   <path d="M152 -95H169Q185 -95 181 -82Q179 -73 165 -76" stroke="#193544" stroke-width="8"/>
+   <path d="M-4 -6L80 -4A14 14 0 1 1 76 24L-2 6Z" stroke="#193544" stroke-width="2.5"/>
+   <path d="M78 10L96 28M89 28H104M139 -93Q132 -88 134 -70L47 -76M-36 -70H45M-32 -70L0 0L26 -70" stroke="#193544" stroke-width="3"/>
+   <path d="M126 -31L121 -53" stroke="#193544" stroke-width="4"/>
+  </g>
+  <path d="M21 -101Q24 -85 42 -92L67 -98Q71 -103 56 -103H26Z" fill="#193544"/>
+  <circle cx="79" cy="10" r="13" fill="#f6ecca" stroke="#193544" stroke-width="3"/>
+  <circle cx="79" cy="10" r="4" fill="#193544"/>
+ </g>
+ <g id="wheel">
+  <circle r="58" fill="#193544" stroke="#f6ecca" stroke-width="3"/>
+  <circle r="38" fill="#f6ecca" stroke="#446b7f" stroke-width="4"/>
+  <circle r="29" fill="none" stroke="#193544" stroke-width="7" stroke-dasharray="9 6.18"/>
+  <circle r="21" fill="#a5c2c7" stroke="#193544" stroke-width="3"/>
+  <path d="M-13 -5Q-6 -18 6 -13" fill="none" stroke="#f6ecca" stroke-width="5"/>
+  <circle r="7" fill="#446b7f"/>
+ </g>
+</defs>
+  <defs>
+    <path id="arrow" d="M2 12h24m-9 -9 9 9-9 9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="chain" transform="translate(34 26) rotate(-28)" stroke="currentColor"><use href="#link"/></g>
+  </defs>
+</svg>
+<header class="wrap">
+  <a class="brand" href="#top"><svg viewBox="0 0 68 52" aria-hidden="true"><use href="#chain"/></svg>Good Turn</a>
+  <button type="button" class="menu" aria-controls="nav" aria-expanded="false">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a href="#repairs">Repairs &amp; prices</a>
+    <a href="#street">Street visits</a>
+    <a href="#story">Our story</a>
+  </nav>
+  <button class="btn book" data-plan="one">Book a visit</button>
+</header>
+<main id="main">
+  <section class="hero wrap">
+    <div class="intro">
+      <p class="eyebrow">Mobile bicycle repair <span>/</span> Portland, OR</p>
+      <h1>Long live<br><em>your bike.</em></h1>
+      <p class="lead">Tell us how you ride and what you’d hate to change. We’ll bring the workshop to your street and figure out the repair together.</p>
+      <div class="actions">
+        <a href="#street" class="btn">Bring us to your block <svg viewBox="0 0 29 24" aria-hidden="true"><use href="#arrow"/></svg></a>
+        <button class="underline" data-plan="one">Book one bike</button>
+      </div>
+    </div>
+    <svg viewBox="-6 8 742 520" class="van" role="img" aria-label="Good Turn’s enamel blue workshop van carries a red touring bike through Portland.">
+
+<g  stroke-linejoin="round" stroke-linecap="round">
+ <path d="M42 396A325 325 0 0 1 692 396Z" fill="#a5c2c7" opacity=".46"/>
+ <path d="M53 226Q94 209 132 219Q133 181 181 191Q202 146 248 173L335 229ZM493 174Q491 149 530 144Q533 121 580 133Q589 110 623 129L694 177Z" fill="#f6ecca"/>
+ <g opacity=".92">
+  <use href="#house" transform="translate(17 188) scale(.74)"/>
+  <use href="#house" transform="translate(116 196) scale(.74)"/>
+  <use href="#house" transform="translate(438 156) scale(.95)"/>
+  <use href="#house" transform="translate(563 185) scale(.8)"/>
+  <use href="#tree" transform="translate(93 103) scale(1.1 1.15)"/>
+  <use href="#tree" transform="translate(689 274) scale(.74 .86)"/>
+ </g>
+ <g fill="none" stroke="#446b7f" stroke-width="2.7">
+  <path d="M554 76Q566 69 577 80Q581 65 596 64M597 98Q604 92 614 99Q616 90 626 87"/>
+ </g>
+ <path d="M2 487H726M37 497H255M471 496H694M108 508H137M621 507H650" stroke="#193544" stroke-width="3"/>
+ <ellipse cx="364" cy="478" rx="311" ry="9" fill="#446b7f"/>
+ <use href="#tourer" transform="translate(241 139) scale(1.12)"/>
+ <!-- Roof rack -->
+ <path d="M137 210H547M160 210L155 233M291 210V232M414 210V232M526 210V233" stroke="#193544" stroke-width="6"/>
+ <path d="M224 205H258M437 205H470" stroke="#b43722" stroke-width="7"/>
+ <!-- Bodywork and pinstripes -->
+ <path d="M52 433L48 410L57 273Q60 230 100 226H517Q560 226 581 258L625 330L677 342Q695 345 695 367V433Q692 444 664 444H66Z" fill="#446b7f" stroke="#193544" stroke-width="5"/>
+ <path d="M56 283L61 253Q66 224 111 224H520Q557 224 574 249L595 283Z" fill="#f6ecca"/>
+ <path d="M57 282Q54 222 104 222H521Q561 222 578 255L599 287" fill="none" stroke="#193544" stroke-width="5"/>
+ <path d="M54 271L60 253Q64 244 86 244H528Q552 244 565 260L605 320L619 338H54Z" fill="#446b7f"/>
+ <path d="M75 254H431M76 262H390" fill="none" stroke="#a5c2c7" stroke-width="3"/>
+ <path d="M53 377H694V390H53Z" fill="#f6ecca"/>
+ <path d="M54 383H693" stroke="#b43722" stroke-width="7"/>
+ <path d="M54 398H691" stroke="#a5c2c7" stroke-width="3"/>
+ <path d="M462 244V425H628M613 339V376M81 270V365H441V270" fill="none" stroke="#193544" stroke-width="2.3"/>
+ <path d="M481 263Q481 254 490 254H541Q554 254 566 274L602 332H481Z" fill="#a5c2c7" stroke="#193544" stroke-width="5"/>
+ <path d="M534 255L522 334M612 333L629 323" stroke="#193544" stroke-width="5"/>
+ <path d="M490 317L517 269M544 314L561 284" stroke="#f6ecca" stroke-width="6"/>
+ <rect x="624" y="298" width="16" height="33" rx="6" fill="#193544"/>
+ <path d="M484 348H506M676 397H696M676 403H696" stroke="#193544" stroke-width="6"/>
+ <rect x="39" y="408" width="54" height="20" rx="6" fill="#a5c2c7" stroke="#193544" stroke-width="4"/>
+ <rect x="655" y="413" width="51" height="20" rx="6" fill="#a5c2c7" stroke="#193544" stroke-width="4"/>
+ <rect x="45" y="347" width="15" height="37" rx="4" fill="#b43722" stroke="#193544" stroke-width="3"/>
+ <rect x="677" y="353" width="22" height="35" rx="8" fill="#f6ecca" stroke="#193544" stroke-width="4"/>
+ <path d="M104 444V422a71 71 0 0 1 142 0v22M499 444V422a71 71 0 0 1 142 0v22" fill="#193544" stroke="#193544" stroke-width="7"/>
+ <use href="#wheel" x="175" y="426"/><use href="#wheel" x="570" y="426"/>
+ <g transform="translate(263 322) rotate(-2)" text-anchor="middle">
+  <text x="2" y="5" class="slant" font-size="77">GOOD TURN</text>
+  <text class="slant cream" font-size="77">GOOD TURN</text>
+  <text y="22" font-size="13" class="tag cream" style="font-size:13px">MOBILE BICYCLE REPAIR</text>
+ </g>
+ <use href="#link" stroke="#f6ecca" transform="translate(529 352) rotate(-16) scale(.58)"/>
+</g>
+
+    </svg>
+  </section>
+
+  <section class="benefits" aria-label="How we work">
+    <div class="wrap">
+      <div>
+        <svg viewBox="0 0 80 80" aria-hidden="true">
+          <path d="M10 67h60M19 66V37l21-19 21 19v29M10 35 40 8l30 27M52 18v-6h8v14"/>
+          <path d="M33 65V42h14v23M39 54h-1M26 35h28" class="light"/>
+        </svg>
+        <div><h2>At your doorstep</h2><p>We come to you, tools and all.</p></div>
+      </div>
+      <div>
+        <svg viewBox="0 0 80 80" aria-hidden="true">
+          <path d="M46 18a16 16 0 0 0-4 17L13 55a8.7 8.7 0 1 0 12 12l23-29a16 16 0 0 0 22-18L59 30l-9-8L61 11a16 16 0 0 0-15 7Z"/>
+          <path class="light" d="M18 61l2 1M35 15l-6-8M25 25l-11-2M57 51l7 7"/>
+        </svg>
+        <div><h2>Repair first</h2><p>Keep what works. Fix what doesn’t.</p></div>
+      </div>
+      <div>
+        <svg viewBox="0 0 80 80" aria-hidden="true">
+          <g transform="rotate(-10 40 40)"><path d="M11 17h59v46H11zM11 31h59M19 24h13"/>
+          <path class="light" d="M20 41h40M20 50h25M56 52l4 4 6-9"/></g>
+        </svg>
+        <div><h2>A record for every bike</h2><p>Its repair history goes with it.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap split repairs" id="repairs">
+    <div>
+      <p class="eyebrow">Repairs &amp; prices</p>
+      <h2>What feels <em>off?</em></h2>
+      <p>Pick a spot on the bike or browse the list. These are labor prices per bike. We’ll agree on any parts with you first.</p>
+      <div class="diagram" role="group" aria-label="Find a repair on the bicycle">
+        <svg viewBox="-80 -135 350 227" aria-hidden="true">
+          <path d="M-75 62h340M-50 70h55M137 70h60" stroke="#446b7f" stroke-width="1.4"/>
+          <use href="#tourer"/>
+        </svg>
+        <button data-part="flat" aria-label="Tires and flats">1</button>
+        <button data-part="brakes" aria-label="Brakes">2</button>
+        <button data-part="gears" aria-label="Shifting">3</button>
+        <button data-part="tune" aria-label="Tune-up">4</button>
+      </div>
+    </div>
+    <div class="rates">
+      <details id="flat" name="service" open>
+        <summary><span>1</span>Flat tire <strong>$25</strong></summary>
+        <p>We’ll find the puncture, check the tire for glass or thorns, and fit a new tube. Price is for one wheel.</p>
+        <button class="underline" data-plan="one" data-service="flat">Plan a flat repair</button>
+      </details>
+      <details id="brakes" name="service">
+        <summary><span>2</span>Brake adjustment <strong>$35</strong></summary>
+        <p>Rubbing, squealing or a lever that pulls too far? We’ll check the pads, center the brakes and adjust cable tension.</p>
+        <button class="underline" data-plan="one" data-service="brakes">Plan a brake adjustment</button>
+      </details>
+      <details id="gears" name="service">
+        <summary><span>3</span>Gear adjustment <strong>$35</strong></summary>
+        <p>We’ll trace that missed shift from lever to wheel, check the cable and dial in the indexing. Then we’ll try it under load.</p>
+        <button class="underline" data-plan="one" data-service="gears">Plan a gear adjustment</button>
+      </details>
+      <details id="tune" name="service">
+        <summary><span>4</span>Full tune-up <strong>$95</strong></summary>
+        <p>For a bike that’s been sitting awhile or has a big ride coming up. We’ll check the wheels, adjust brakes and gears, clean and lubricate the chain, and test ride it.</p>
+        <button class="underline" data-plan="one" data-service="tune">Plan a tune-up</button>
+      </details>
+      <button class="underline unsure" data-plan="one">I’m not sure what it needs</button>
+    </div>
+  </section>
+
+  <section class="street" id="street">
+    <div class="wrap split">
+      <svg viewBox="0 0 660 453" role="img" aria-label="Three neighbors’ bicycles waiting on a tree-lined street.">
+        <circle cx="438" cy="130" r="103" fill="#f6ecca"/>
+        <path d="M50 83q38-6 48 9 8-21 35-28M142 42q20-6 24 4 12-14 29-13" fill="none" stroke="#193544" stroke-width="4" stroke-linecap="round"/>
+        <use href="#tree" transform="translate(84 114) scale(1.35)"/>
+        <use href="#house" transform="translate(387 95) scale(.94)"/>
+        <use href="#house" transform="translate(117 91) scale(.95)"/>
+        <use href="#house" transform="translate(210 30) scale(1.2)"/>
+        <use href="#tree" transform="translate(568 66) scale(1.5)"/>
+        <path d="M30 347H628M5 394H654M109 423H296M388 413H530" stroke="#193544" stroke-width="5" stroke-linecap="round"/>
+        <path d="M25 310H630V365H25Z" fill="#446b7f"/>
+        <path d="M23 303H635M23 333H635" stroke="#f6ecca" stroke-width="9"/>
+        <path id="picket" d="M27 345v-65l8-8 8 8v65z" fill="#f6ecca"/>
+        <g id="fence">
+          <use href="#picket" x="26"/><use href="#picket" x="52"/><use href="#picket" x="78"/><use href="#picket" x="104"/>
+        </g>
+        <use href="#fence" x="104"/><use href="#fence" x="208"/><use href="#fence" x="312"/><use href="#fence" x="416"/><use href="#fence" x="520"/>
+        <use href="#tourer" transform="translate(68 349) scale(.74)"/>
+        <g transform="translate(291 363)" stroke-linecap="round" stroke-linejoin="round" fill="none">
+          <use href="#rim" transform="scale(.5)"/><use href="#rim" transform="translate(85 0) scale(.5)"/>
+          <path d="M0 0L22 -30 37 3ZM37 3L69 -24 85 0M69 -24L62 -49" stroke="#b43722" stroke-width="5"/>
+          <path d="M22 -30 16 -42M6 -44H27M62 -49L70 -60H54M38 4L46 14H54" stroke="#193544" stroke-width="5"/>
+          <circle cx="37" cy="3" r="7" stroke="#193544" stroke-width="3" fill="#f6ecca"/>
+          <circle cx="69" cy="-65" r="5" fill="#b43722"/>
+        </g>
+        <use href="#tourer" transform="translate(464 349) scale(.73)"/>
+      </svg>
+      <div>
+        <p class="eyebrow">Street visits</p>
+        <h2>One stop.<br><em>A whole block.</em></h2>
+        <p>Got a neighbor with a flat? A kid who’s just grown into a hand-me-down? Pick a driveway and bring two to six bikes. We’ll set up shop for the afternoon.</p>
+        <p>Each rider gets their own estimate and repair record. Same prices as a solo visit.</p>
+        <button class="btn" data-plan="street">Plan a street visit <svg viewBox="0 0 29 24" aria-hidden="true"><use href="#arrow"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap split story" id="story">
+    <div>
+      <p class="eyebrow">Our story</p>
+      <h2>There you are,<br><em>old friend.</em></h2>
+      <p>One of our favorite bikes is a steel tourer from 2003. It’s crossed two and a half countries. Its owner took the train through most of Belgium.</p>
+      <p>When the gears started slipping, he wanted to keep the shifters his hands knew by heart. A new cable did the trick.</p>
+      <p>That’s why we come to you. Every bike has a history. We leave a little card so the next person knows it, too.</p>
+    </div>
+    <div class="records">
+      <div class="record" aria-live="polite">
+        <div><b class="brand">Good Turn</b><span class="caption">Bike record / <span id="number">01</span></span></div>
+        <h3>2003 steel tourer</h3>
+        <p id="entry">Replaced the rear shift cable.<br>Kept the original shifters.</p>
+        <div>Keep this card with the bike.<svg viewBox="0 0 68 52" aria-hidden="true"><use href="#chain"/></svg></div>
+      </div>
+      <button class="underline" id="next">Next entry <svg viewBox="0 0 29 24" aria-hidden="true"><use href="#arrow"/></svg></button>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top"><svg viewBox="0 0 68 52" aria-hidden="true"><use href="#chain"/></svg>Good Turn</a>
+    <span>Mobile bicycle repair &nbsp; / &nbsp; Portland, OR</span>
+    <a class="underline" href="#top">Back to top ↑</a>
+  </div>
+  <div class="wrap disclaimer">Fictional service preview. Prices are examples. No appointments are submitted.</div>
+</footer>
+<dialog aria-labelledby="planner-title">
+  <button class="close" aria-label="Close visit planner">×</button>
+  <p class="eyebrow">Good Turn / Preview</p>
+  <h2 id="planner-title">Plan a visit</h2>
+  <form id="planner">
+    <fieldset>
+      <legend>Who’s riding?</legend>
+      <label><input type="radio" name="visit" value="one" checked>One bike</label>
+      <label><input type="radio" name="visit" value="street">My block</label>
+    </fieldset>
+    <label id="repair-field">What does your bike need?
+      <select name="repair">
+        <option value="">I’m not sure yet</option>
+        <option value="flat">Flat tire · $25</option>
+        <option value="brakes">Brake adjustment · $35</option>
+        <option value="gears">Gear adjustment · $35</option>
+        <option value="tune">Full tune-up · $95</option>
+      </select>
+    </label>
+    <label id="count-field" hidden>How many bikes?
+      <select name="count"><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select>
+    </label>
+    <label>Preferred day
+      <select name="day"><option>Tuesday</option><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Saturday</option></select>
+    </label>
+    <button type="submit" class="btn">Preview my plan <svg viewBox="0 0 29 24" aria-hidden="true"><use href="#arrow"/></svg></button>
+  </form>
+  <section id="result" hidden>
+    <h3 tabindex="-1"></h3>
+    <p></p>
+    <button class="underline">Edit my plan</button>
+  </section>
+  <small>Local demo only. No booking is made and nothing is sent.</small>
+</dialog>
+</body>
+</html>
