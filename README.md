@@ -1,6 +1,6 @@
 # Good Turn
 
-Website for Good Turn Bike Repair, hosted with GitHub Pages.
+Website for Good Turn Bike Repair.
 
 A fictional mobile bicycle workshop in Portland, Oregon. This design explores what it means to keep the bikes on a whole street rolling, from a child’s first hand-me-down to a well-traveled steel tourer.
 
